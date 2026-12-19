@@ -1,1 +1,2 @@
 line from bug-branch
+line from master
