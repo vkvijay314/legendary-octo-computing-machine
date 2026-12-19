@@ -1,1 +1,2 @@
 line from bug-branch
+line2 from bug-branch
